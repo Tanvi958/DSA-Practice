@@ -279,6 +279,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0049-group-anagrams](https://github.com/Tanvi958/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/Tanvi958/DSA-Practice/tree/master/0057-insert-interval) |
 | [0162-find-peak-element](https://github.com/Tanvi958/DSA-Practice/tree/master/0162-find-peak-element) |
+| [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0287-find-the-duplicate-number](https://github.com/Tanvi958/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0447-number-of-boomerangs](https://github.com/Tanvi958/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [0506-relative-ranks](https://github.com/Tanvi958/DSA-Practice/tree/master/0506-relative-ranks) |
@@ -365,6 +366,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Tanvi958/DSA-Practice/tree/master/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [1260-shift-2d-grid](https://github.com/Tanvi958/DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tanvi958/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
@@ -435,6 +437,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanvi958/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Tanvi958/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Tanvi958/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Tanvi958/DSA-Practice/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Tanvi958/DSA-Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
@@ -444,6 +447,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tanvi958/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Tanvi958/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Tanvi958/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Tanvi958/DSA-Practice/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
 ## Binary Tree
@@ -512,6 +516,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Tanvi958/DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Tanvi958/DSA-Practice/tree/master/1584-min-cost-to-connect-all-points) |
