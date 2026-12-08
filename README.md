@@ -381,6 +381,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Tanvi958/DSA-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/Tanvi958/DSA-Practice/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Tanvi958/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Tanvi958/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/Tanvi958/DSA-Practice/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Tanvi958/DSA-Practice/tree/master/0540-single-element-in-a-sorted-array) |
@@ -602,4 +603,8 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Tanvi958/DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Tanvi958/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tanvi958/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
