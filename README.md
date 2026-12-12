@@ -393,6 +393,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Tanvi958/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0086-partition-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0086-partition-list) |
 | [0287-find-the-duplicate-number](https://github.com/Tanvi958/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0821-shortest-distance-to-a-character](https://github.com/Tanvi958/DSA-Practice/tree/master/0821-shortest-distance-to-a-character) |
 | [0876-middle-of-the-linked-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
@@ -409,6 +410,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Tanvi958/DSA-Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Tanvi958/DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
+| [0086-partition-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0086-partition-list) |
 | [0707-design-linked-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
