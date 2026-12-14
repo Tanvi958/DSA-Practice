@@ -616,4 +616,12 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Tanvi958/DSA-Practice/tree/master/0278-first-bad-version) |
+## Backtracking
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Tanvi958/DSA-Practice/tree/master/0052-n-queens-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Tanvi958/DSA-Practice/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
