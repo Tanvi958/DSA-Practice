@@ -294,6 +294,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Tanvi958/DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Tanvi958/DSA-Practice/tree/master/1584-min-cost-to-connect-all-points) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tanvi958/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Tanvi958/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/Tanvi958/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Tanvi958/DSA-Practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Tanvi958/DSA-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -373,6 +374,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0200-number-of-islands](https://github.com/Tanvi958/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Tanvi958/DSA-Practice/tree/master/0733-flood-fill) |
 | [1260-shift-2d-grid](https://github.com/Tanvi958/DSA-Practice/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/Tanvi958/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tanvi958/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
@@ -452,6 +454,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Tanvi958/DSA-Practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Tanvi958/DSA-Practice/tree/master/0733-flood-fill) |
+| [1992-find-all-groups-of-farmland](https://github.com/Tanvi958/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -462,6 +465,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0207-course-schedule](https://github.com/Tanvi958/DSA-Practice/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Tanvi958/DSA-Practice/tree/master/0733-flood-fill) |
+| [1992-find-all-groups-of-farmland](https://github.com/Tanvi958/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
