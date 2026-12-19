@@ -293,6 +293,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Tanvi958/DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Tanvi958/DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Tanvi958/DSA-Practice/tree/master/1584-min-cost-to-connect-all-points) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanvi958/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tanvi958/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Tanvi958/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/Tanvi958/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
@@ -342,6 +343,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0856-score-of-parentheses](https://github.com/Tanvi958/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tanvi958/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Tanvi958/DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanvi958/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Tanvi958/DSA-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Tanvi958/DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Tanvi958/DSA-Practice/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
@@ -399,6 +401,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0287-find-the-duplicate-number](https://github.com/Tanvi958/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0821-shortest-distance-to-a-character](https://github.com/Tanvi958/DSA-Practice/tree/master/0821-shortest-distance-to-a-character) |
 | [0876-middle-of-the-linked-list](https://github.com/Tanvi958/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tanvi958/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Tanvi958/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
 |  |
