@@ -311,6 +311,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/Tanvi958/DSA-Practice/tree/master/0012-integer-to-roman) |
+| [0319-bulb-switcher](https://github.com/Tanvi958/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Tanvi958/DSA-Practice/tree/master/0367-valid-perfect-square) |
 | [0447-number-of-boomerangs](https://github.com/Tanvi958/DSA-Practice/tree/master/0447-number-of-boomerangs) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Tanvi958/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -636,4 +637,8 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Tanvi958/DSA-Practice/tree/master/0052-n-queens-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tanvi958/DSA-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
