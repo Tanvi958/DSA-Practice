@@ -335,6 +335,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0005-longest-palindromic-substring](https://github.com/Tanvi958/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Tanvi958/DSA-Practice/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/Tanvi958/DSA-Practice/tree/master/0012-integer-to-roman) |
+| [0044-wildcard-matching](https://github.com/Tanvi958/DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Tanvi958/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Tanvi958/DSA-Practice/tree/master/0072-edit-distance) |
 | [0205-isomorphic-strings](https://github.com/Tanvi958/DSA-Practice/tree/master/0205-isomorphic-strings) |
@@ -360,6 +361,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/Tanvi958/DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0605-can-place-flowers](https://github.com/Tanvi958/DSA-Practice/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/Tanvi958/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tanvi958/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -566,6 +568,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Tanvi958/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0044-wildcard-matching](https://github.com/Tanvi958/DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Tanvi958/DSA-Practice/tree/master/0072-edit-distance) |
 | [0678-valid-parenthesis-string](https://github.com/Tanvi958/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Tanvi958/DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -580,6 +583,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Tanvi958/DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/Tanvi958/DSA-Practice/tree/master/0044-wildcard-matching) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Tanvi958/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Search Tree
 |  |
