@@ -307,6 +307,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [3731-find-missing-elements](https://github.com/Tanvi958/DSA-Practice/tree/master/3731-find-missing-elements) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Tanvi958/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Tanvi958/DSA-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tanvi958/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -629,6 +630,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Tanvi958/DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Tanvi958/DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tanvi958/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Interactive
 |  |
 | ------- |
