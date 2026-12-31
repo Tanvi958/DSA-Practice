@@ -512,6 +512,7 @@ This repository reflects my consistency, problem-solving ability, and dedication
 | [0207-course-schedule](https://github.com/Tanvi958/DSA-Practice/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Tanvi958/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Tanvi958/DSA-Practice/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Tanvi958/DSA-Practice/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
